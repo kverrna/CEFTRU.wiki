@@ -17,5 +17,5 @@ Agora dê as permissões necessárias para o script funcionar, digite o comando:
 Pronto agora podemos começar.... Digite o comando:<br>
 `./alfresco_instalador.sh` <br><br>
 Fiquei atento, pois durante a instalação serão feitas perguntas de confirmação de instalação. 
-A maioria basta teclar <y> e <Enter>.
+A maioria basta teclar y e Enter.
  
